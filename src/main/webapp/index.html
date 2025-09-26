@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EpochBid - Online Bidding Platform</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">EpochBid</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Live Auctions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">How It Works</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <a href="login.jsp" class="btn btn-outline-light me-2">Login</a>
+                    <a href="register.jsp" class="btn btn-light">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section bg-light-green py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Bid & Win Amazing Products on <span class="text-success">EpochBid</span></h1>
+                    <p class="lead mb-4">Join thousands of happy bidders and get your favorite products at unbelievable prices!</p>
+                    <div class="d-flex gap-3">
+                        <a href="register.jsp" class="btn btn-success btn-lg px-4">Start Bidding</a>
+                        <a href="#" class="btn btn-outline-success btn-lg px-4">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="assets/auctionimage.jpg" alt="Auction Items" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Auctions -->
+    <section class="py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">Featured Auctions</h2>
+                <a href="#" class="btn btn-outline-success">View All</a>
+            </div>
+            <div class="row g-4">
+                <!-- Auction Item 1 -->
+                <div class="col-md-4">
+                    <div class="card auction-card h-100 border-success">
+                        <div class="badge bg-danger position-absolute top-0 end-0 m-2">Ending Soon</div>
+                        <img src="assets/lamp.jpeg" class="card-img-top" alt="Product">
+                        <div class="card-body">
+                            <h5 class="card-title">Latest Smartphone</h5>
+                            <p class="card-text text-muted">Brand new flagship smartphone with 128GB storage</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <p class="mb-0 fw-bold text-success">Current Bid: $320</p>
+                                    <small class="text-muted">15 bids</small>
+                                </div>
+                                <div class="text-end">
+                                    <p class="mb-0 fw-bold">Ends In:</p>
+                                    <small class="text-danger" id="countdown1">02:15:33</small>
+                                </div>
+                            </div>
+                            <a href="auction-details.html" class="btn btn-success w-100">Place Bid</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Auction Item 2 -->
+                <div class="col-md-4">
+                    <div class="card auction-card h-100 border-success">
+                        <img src="assets/car.jpeg" class="card-img-top" alt="Product">
+                        <div class="card-body">
+                            <h5 class="card-title">Gaming Laptop</h5>
+                            <p class="card-text text-muted">High-performance laptop with RTX 3080</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <p class="mb-0 fw-bold text-success">Current Bid: $850</p>
+                                    <small class="text-muted">28 bids</small>
+                                </div>
+                                <div class="text-end">
+                                    <p class="mb-0 fw-bold">Ends In:</p>
+                                    <small class="text-danger" id="countdown2">01:45:12</small>
+                                </div>
+                            </div>
+                            <a href="auction-details.html" class="btn btn-success w-100">Place Bid</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Auction Item 3 -->
+                <div class="col-md-4">
+                    <div class="card auction-card h-100 border-success">
+                        <div class="badge bg-success position-absolute top-0 end-0 m-2">New</div>
+                        <img src="assets/watch.jpeg" class="card-img-top" alt="Product">
+                        <div class="card-body">
+                            <h5 class="card-title">Luxury Watch</h5>
+                            <p class="card-text text-muted">Authentic Swiss-made automatic watch</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <p class="mb-0 fw-bold text-success">Current Bid: $420</p>
+                                    <small class="text-muted">9 bids</small>
+                                </div>
+                                <div class="text-end">
+                                    <p class="mb-0 fw-bold">Ends In:</p>
+                                    <small class="text-danger" id="countdown3">03:30:45</small>
+                                </div>
+                            </div>
+                            <a href="auction-details.html" class="btn btn-success w-100">Place Bid</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">How EpochBid Works</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 bg-transparent text-center">
+                        <div class="card-body">
+                            <div class="icon-box bg-success bg-opacity-10 text-success rounded-circle mx-auto mb-4">
+                                <i class="fas fa-user-plus fa-2x"></i>
+                            </div>
+                            <h5 class="card-title">1. Register</h5>
+                            <p class="card-text">Create your free account in just a few simple steps.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 bg-transparent text-center">
+                        <div class="card-body">
+                            <div class="icon-box bg-success bg-opacity-10 text-success rounded-circle mx-auto mb-4">
+                                <i class="fas fa-gavel fa-2x"></i>
+                            </div>
+                            <h5 class="card-title">2. Bid</h5>
+                            <p class="card-text">Place your bids on items you love.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 bg-transparent text-center">
+                        <div class="card-body">
+                            <div class="icon-box bg-success bg-opacity-10 text-success rounded-circle mx-auto mb-4">
+                                <i class="fas fa-trophy fa-2x"></i>
+                            </div>
+                            <h5 class="card-title">3. Win</h5>
+                            <p class="card-text">If you have the highest bid when the auction ends, you win!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Popular Categories</h2>
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <a href="#" class="category-card card h-100 text-decoration-none text-dark border-success">
+                        <div class="card-body text-center">
+                            <i class="fas fa-mobile-alt fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Electronics</h5>
+                            <p class="card-text text-muted">125 Active</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="#" class="category-card card h-100 text-decoration-none text-dark border-success">
+                        <div class="card-body text-center">
+                            <i class="fas fa-tshirt fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Fashion</h5>
+                            <p class="card-text text-muted">89 Active</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="#" class="category-card card h-100 text-decoration-none text-dark border-success">
+                        <div class="card-body text-center">
+                            <i class="fas fa-home fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Home & Garden</h5>
+                            <p class="card-text text-muted">67 Active</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="#" class="category-card card h-100 text-decoration-none text-dark border-success">
+                        <div class="card-body text-center">
+                            <i class="fas fa-car fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Vehicles</h5>
+                            <p class="card-text text-muted">42 Active</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">What Our Bidders Say</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="card border-success">
+                                    <div class="card-body text-center p-4">
+                                        <img src="https://via.placeholder.com/100?text=User1" class="rounded-circle mb-3" alt="User">
+                                        <p class="lead mb-4">"I won a brand new laptop for half the retail price! EpochBid is my go-to for great deals."</p>
+                                        <h5 class="fw-bold">Sarah Johnson</h5>
+                                        <p class="text-muted">Member since 2022</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card border-success">
+                                    <div class="card-body text-center p-4">
+                                        <img src="https://via.placeholder.com/100?text=User2" class="rounded-circle mb-3" alt="User">
+                                        <p class="lead mb-4">"The bidding process is so easy and transparent. I've won multiple auctions already!"</p>
+                                        <h5 class="fw-bold">Michael Chen</h5>
+                                        <p class="text-muted">Member since 2021</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card border-success">
+                                    <div class="card-body text-center p-4">
+                                        <img src="https://via.placeholder.com/100?text=User3" class="rounded-circle mb-3" alt="User">
+                                        <p class="lead mb-4">"Excellent customer service and a wide variety of products to bid on. Highly recommended!"</p>
+                                        <h5 class="fw-bold">Emma Rodriguez</h5>
+                                        <p class="text-muted">Member since 2023</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon bg-success rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon bg-success rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-success text-white">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Ready to Start Bidding?</h2>
+            <p class="lead mb-5">Join thousands of happy bidders and get amazing deals on products you love.</p>
+            <a href="register.jsp" class="btn btn-light btn-lg px-5">Sign Up Now - It's Free!</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">EpochBid</h5>
+                    <p>The premier online bidding platform where you can find amazing deals on a wide variety of products.</p>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Auctions</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">How It Works</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Categories</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Electronics</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Fashion</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Home & Garden</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Vehicles</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Collectibles</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h6 class="fw-bold mb-3">Newsletter</h6>
+                    <p>Subscribe to get updates on new auctions and special offers.</p>
+                    <form class="mb-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your Email">
+                            <button class="btn btn-success" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                    <p class="small text-muted">We'll never share your email with anyone else.</p>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0">&copy; 2023 EpochBid. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="small mb-0">
+                        <a href="#" class="text-white text-decoration-none">Terms of Service</a> | 
+                        <a href="#" class="text-white text-decoration-none">Privacy Policy</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
